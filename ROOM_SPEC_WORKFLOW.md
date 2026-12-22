@@ -8,6 +8,8 @@ The clean plan controls the overhead layout. The room spec adds the missing heig
 
 Do not start a real-looking room image from the overhead plan alone.
 
+Use the information Chrissy has already supplied. Workflow discovery must not hold up an authorized image once the important facts are known. A floor-only material preview from a readable layout does not need invented room details or another plain-room approval.
+
 ## Step 1: Gather the room information
 
 Ask Chrissy one short question at a time. Collect:
@@ -59,6 +61,8 @@ Before generating, follow the wall-map part of `ROOM_LAYOUT_AND_SCALE_CHECK.md`.
 
 Do this even when the plan is rotated. Do not replace the wall map with changing left-and-right descriptions.
 
+Record door leaves, hinge sides and swings separately from built walls; preserve full-height closet/shower dividers and square returns. Record whether a fitting projects directly from a short wall and faces into the shower. Camera directions must identify a fixed starting point and what is behind the viewer, not only “front” or “left.”
+
 ## Step 4: Build the reference set
 
 Use every relevant original source and approved reference image for that room whenever the image maker can accept it.
@@ -78,6 +82,8 @@ Clearly label the purpose of each reference:
 For a revision, write the full desired result again. Do not send only the newest correction. The written room spec must carry forward every approved decision so the new image call does not depend on a rejected draft.
 
 Use `visualizer-tools/fresh-revision-builder.html` to check the source list and prepare the complete request. The tool must not produce the request until the agent confirms that no rejected true-room visualization is included.
+
+If Chrissy asks to return to a prior picture and its identity is unclear, stop generating replacements. Show unchanged numbered candidates and keep each number tied to its exact source file. Use `visualizer-tools/draft-chooser.html` when useful. Expand the choices to older saved pictures if none is right. Choosing a base does not approve every detail or request a save. If Chrissy explicitly selects an otherwise rejected picture, her specific instruction controls that revision; retain the original plan and product sources. If she explicitly requests no image references, follow that instruction with a complete written description and report any resulting drift honestly.
 
 If the image maker cannot accept every relevant approved reference in one request, do not silently leave images out. Tell Chrissy what cannot be included and use a clearly labeled combined reference sheet or another agreed method.
 
@@ -119,6 +125,8 @@ After Chrissy approves the plain room, record its approved layout in the written
 
 Material images control appearance. Confirmed room measurements control scale.
 
+Keep parent tile size, installed cut size and mosaic sheet size separate. Use `visualizer-tools/finish-details-check.html` to prepare cut sizes, physical band placement, exact surface limits and separate grout choices. Paste its words into the full room description. Keep all other surfaces, doors, walls, cabinets, fixtures and the camera unchanged for a finish-only correction.
+
 Before generating, follow `ROOM_LAYOUT_AND_SCALE_CHECK.md`:
 
 - Record the exact maker, product, item number, piece size, and full sheet size when there is one.
@@ -147,6 +155,8 @@ Never send a rejected true-room visualization as a reference for a later view or
 ## Step 9: Save after approval
 
 Show each view separately. Ask whether that exact view is worth saving and what filename Chrissy wants.
+
+Keep her exact image name, add an appropriate image extension only if needed, check for an existing file and never overwrite without explicit replacement instructions. Verify that the saved file matches the selected generation. Record saving separately from layout, finish and scale approval. A saved image may still carry unresolved measurements; do not call it checked simply because it was saved. Use the picture chooser to prepare a note, not as a claim that it has performed the save.
 
 Record the approved view, its camera position, the references used, and the full approved written room spec in the room handoff.
 

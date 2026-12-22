@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tile cuts, bands and grout</title>
+  <style>
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: #f7f4ef; color: #242321; font: 17px Arial, sans-serif; }
+    main { max-width: 940px; margin: 30px auto; padding: 0 20px 40px; }
+    h1 { font-size: 36px; margin-bottom: 10px; }
+    p { line-height: 1.5; }
+    section { background: white; padding: 22px; margin: 20px 0; border: 1px solid #d9d0c5; border-radius: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 15px; }
+    label { display: block; font-weight: bold; margin: 10px 0; }
+    input:not([type=checkbox]), select, textarea { display: block; width: 100%; font: inherit; padding: 10px; margin-top: 7px; border: 1px solid #958b80; border-radius: 6px; }
+    input:focus, select:focus, textarea:focus, button:focus { outline: 3px solid #a7c7ae; }
+    .small { font-size: 14px; color: #645f58; }
+    button { background: #455d4b; color: white; font: inherit; padding: 12px 18px; border: 0; border-radius: 7px; cursor: pointer; margin-right: 8px; }
+    #message { color: #963a24; font-weight: bold; }
+    #instructions { min-height: 350px; }
+    #bandDiagram { width: 100%; max-height: 440px; }
+    a { color: #355c40; }
+    @media(max-width:650px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Tile cuts, bands and grout</h1>
+  <p>Keep the original tile size separate from the finished cut. Check a band's position in inches before asking for a room picture. This prepares review directions; it does not draw or certify the actual installation.</p>
+  <section>
+    <h2>1. Tile and surface</h2>
+    <label>Material and exact item <input id="material" placeholder="Maker, color, finish and item number"></label>
+    <label>Where this material goes <input id="surface" placeholder="Example: Shower walls only"></label>
+    <label>What does the reference picture show?
+      <select id="referenceType"><option value="one tile">One tile</option><option value="paired pieces">Two pieces shown together</option><option value="color sample">A color sample only</option><option value="full mosaic sheet">One complete mosaic sheet</option></select>
+    </label>
+    <div class="grid">
+      <label>Finished piece width in inches <input id="pieceWidth" type="number" min="0.001" step="any" placeholder="Example: 6"></label>
+      <label>Finished piece height in inches <input id="pieceHeight" type="number" min="0.001" step="any" placeholder="Example: 6"></label>
+      <label>Original tile width, if cutting <input id="parentWidth" type="number" min="0.001" step="any" placeholder="Example: 12"></label>
+      <label>Original tile height, if cutting <input id="parentHeight" type="number" min="0.001" step="any" placeholder="Example: 12"></label>
+    </div>
+    <p class="small">Use decimal inches: 2.5 means 2½ inches, not 2 feet 5 inches. A mosaic's full sheet still controls its overall repeat; use the sheet checker linked below.</p>
+  </section>
+  <section>
+    <h2>2. Optional wall band</h2>
+    <label><input id="hasBand" type="checkbox"> This material forms a wall band.</label>
+    <div id="bandFields" hidden>
+      <div class="grid">
+        <label>Full wall height in inches <input id="wallHeight" type="number" min="0.001" step="any" placeholder="Example: 108 for 9 feet"></label>
+        <label>Number of tile rows in band <input id="bandRows" type="number" min="1" step="1" placeholder="Example: 2"></label>
+        <label>Measure the band from
+          <select id="bandMeasure"><option value="bottom-from-floor">Floor to BOTTOM of band</option><option value="top-from-ceiling">Ceiling to TOP of band</option></select>
+        </label>
+        <label>That distance in inches <input id="bandDistance" type="number" min="0" step="any" placeholder="Example: 48"></label>
+        <label>Joint width in inches <input id="joint" type="number" min="0" step="any" value="0"></label>
+        <label>Band's finish <input id="bandFinish" placeholder="Example: Matte, with glossy above and below"></label>
+      </div>
+      <label>Band is limited to <input id="bandSurface" placeholder="Example: Shower walls only; stop at the shower boundary"></label>
+      <label>Edging above and below <input id="trim" placeholder="Example: Matching jolly at top and bottom"></label>
+      <p class="small">Zero joint width gives a nominal row check. Any edging thickness is separate and is not included in this band's tile height.</p>
+    </div>
+    <svg id="bandDiagram" viewBox="0 0 700 440" role="img" aria-label="Measured band position on a plain wall" hidden></svg>
+  </section>
+  <section>
+    <h2>3. Keep the change in its proper place</h2>
+    <label>Grout for this surface <textarea id="grout" placeholder="Example: Light warm beige that blends with the field tile; keep the dark veins inside the accent tiles."></textarea></label>
+    <label>What must stay unchanged? <textarea id="keep" placeholder="Room outline, door swing, solid shower wall, cabinet locations, other wall finishes, camera, tile pattern and edge cuts."></textarea></label>
+    <button id="check" type="button">Check these details</button>
+    <p id="message" role="alert"></p>
+  </section>
+  <section>
+    <h2>Words for the image request</h2>
+    <textarea id="instructions" readonly aria-label="Finish instructions"></textarea>
+    <button id="copy" type="button">Copy these words</button>
+    <p class="small">Compare the generated picture with the source afterward. Correct color, correct shape, correct size and correct location are separate checks.</p>
+  </section>
+  <p><a href="material-scale-check.html">Check full mosaic sheets</a> · <a href="fresh-revision-builder.html">Prepare a fresh image request</a> · <a href="draft-chooser.html">Choose the exact picture</a></p>
+</main>
+<script src="finish-details-check.js"></script>
+</body>
+</html>

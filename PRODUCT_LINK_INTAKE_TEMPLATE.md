@@ -56,6 +56,9 @@ Show imperial measurements first.
 - Count how many pieces run across and how many rows run through the complete sheet when the flat maker image makes this clear.
 - Record which full-sheet side will run across the named room surface and which side will run front to back. Turning a rectangular sheet changes the repeat count.
 - For multi-tile patterns, record how many separate tiles create one complete repeat.
+- Record the original uncut tile size separately from the finished installed cut. A 6 × 6-inch accent cut from a 12 × 12-inch tile stays a 6 × 6-inch installed piece. Do not shrink the entire original face into every cut.
+- A picture showing two pieces together is not one tile. Record each piece's outline and dimensions before assigning scale.
+- Use `visualizer-tools/finish-details-check.html` for cut sizes, surface limits, grout and measured bands. This supplements the full-sheet scale checker; it does not replace it.
 
 ### Matching pieces
 

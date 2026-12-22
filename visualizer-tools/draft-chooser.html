@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a picture</title>
+  <style>
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; background: #f7f4ef; color: #242321; font: 17px Arial, sans-serif; }
+    main { max-width: 1100px; margin: 30px auto; padding: 0 20px 40px; }
+    h1 { font-size: 36px; margin-bottom: 10px; }
+    p { line-height: 1.5; }
+    section { background: white; padding: 22px; margin: 20px 0; border: 1px solid #d9d0c5; border-radius: 12px; }
+    label { display: block; font-weight: bold; margin: 12px 0; }
+    input:not([type=radio]):not([type=checkbox]), select, textarea { display: block; width: 100%; font: inherit; padding: 10px; margin-top: 7px; border: 1px solid #958b80; border-radius: 6px; }
+    input:focus, select:focus, textarea:focus, button:focus { outline: 3px solid #a7c7ae; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; }
+    .card { border: 2px solid #ddd; border-radius: 10px; padding: 12px; overflow-wrap: anywhere; }
+    .card:has(input:checked) { border-color: #455d4b; background: #eff5ef; }
+    .card img { width: 100%; height: 230px; object-fit: contain; background: #f3f1ec; }
+    .small { font-size: 14px; color: #645f58; }
+    button { background: #455d4b; color: white; font: inherit; padding: 12px 18px; border: 0; border-radius: 7px; cursor: pointer; margin: 10px 5px 0 0; }
+    #message { color: #963a24; font-weight: bold; }
+    #record { min-height: 280px; }
+    a { color: #355c40; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Choose a picture</h1>
+  <p>Use this when several versions look alike or you want an earlier picture. Numbered pictures stay tied to their original files. Choosing a picture does not save it or approve its measurements.</p>
+  <p class="small">Pictures stay on this computer. This page does not upload, copy, move, replace or delete files. The agent carries out your chosen save after checking the note.</p>
+  <section>
+    <h2>1. Compare the pictures</h2>
+    <label>Add the pictures you want to compare
+      <input id="pictures" type="file" accept="image/png,image/jpeg,image/webp" multiple>
+    </label>
+    <p class="small">Use a few clear choices at a time. If none is right, add older saved pictures as well. Adding pictures keeps the existing numbers; choosing again is required after the list changes.</p>
+    <div id="candidates" class="grid" aria-live="polite"></div>
+    <p id="selected" aria-live="polite">No picture chosen.</p>
+  </section>
+  <section>
+    <h2>2. Record only what you decided</h2>
+    <label>Job and room <input id="job" type="text" placeholder="The confirmed job and room"></label>
+    <label>What do you want to do?
+      <select id="action">
+        <option value="edit">Use this picture for the next change</option>
+        <option value="save">Save this picture as a new image</option>
+        <option value="replace">Replace an existing saved image</option>
+      </select>
+    </label>
+    <div id="namePanel" hidden>
+      <label>Your exact save name <input id="saveName" type="text" placeholder="Keep spaces and capital letters"></label>
+      <p class="small">An image ending is added if needed. If this name already exists, the agent must stop before replacing it.</p>
+    </div>
+    <label id="replacePanel" hidden><input id="replaceApproved" type="checkbox"> I specifically asked to replace the existing image with this name.</label>
+    <p>These checks are separate from saving. Leave anything unchecked as “Not checked.”</p>
+    <div class="grid">
+      <label>Room or pattern layout <select id="layout"><option value="Not checked">Not checked</option><option value="Accepted">Accepted</option><option value="Needs correction">Needs correction</option></select></label>
+      <label>Materials and finishes <select id="materials"><option value="Not checked">Not checked</option><option value="Accepted">Accepted</option><option value="Needs correction">Needs correction</option></select></label>
+      <label>Tile size and proportions <select id="scale"><option value="Not checked">Not checked</option><option value="Accepted">Accepted</option><option value="Needs correction">Needs correction</option></select></label>
+    </div>
+    <label>Approved details to carry forward <textarea id="approvedDetails" placeholder="Only confirmed choices. Leave failed-attempt history in the learning notes."></textarea></label>
+    <button id="prepare" type="button">Prepare choice note</button>
+    <p id="message" role="alert"></p>
+  </section>
+  <section>
+    <h2>3. Give this note to the agent</h2>
+    <textarea id="record" readonly aria-label="Picture choice note"></textarea>
+    <button id="copy" type="button">Copy note</button>
+    <p class="small">The note identifies the exact file with a file fingerprint: a long code used to confirm that two files match. It does not certify dimensions or authorize a public upload. Browser file names do not reveal the full folder path; the agent must locate and verify the exact source.</p>
+  </section>
+  <p><a href="fresh-revision-builder.html">Prepare the next image request</a> · <a href="finish-details-check.html">Check tile cuts, bands and grout</a></p>
+</main>
+<script src="draft-chooser.js"></script>
+</body>
+</html>

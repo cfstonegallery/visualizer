@@ -31,3 +31,7 @@ A public repository can be viewed and downloaded by anyone.
 ## Later Zoe cycles
 
 After the first setup is complete, each successful Zoe cycle should commit and push its finished Visualizer changes. If GitHub is unavailable, finish the safe local work, clearly report that the push did not happen, and leave the work ready for the next push.
+
+Review tracked shared files as well as ignored job folders. A tracked learning ledger can contain new private client facts. Keep those additions local; publish generalized rules and tool examples instead. Stage an explicit list of reviewed shared files, never the entire workspace. Check that no client folder, image, source path or private handoff enters the outgoing change. Earlier repository history is not rewritten by this check.
+
+The detailed local `AGENTS.md` also includes a private client index. Prepare a public copy without that index for upload, while leaving Chrissy's complete local instructions unchanged. Record that the local file will differ from its public copy. Do not mistake that expected difference for permission to replace the private instructions.

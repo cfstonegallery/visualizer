@@ -11,7 +11,7 @@ A clean plan is a planning picture. It is not automatically a construction, orde
 ## Step 1: Keep the original
 
 - Confirm the active job folder.
-- Save an unchanged copy of the source inside that job's `floor-plans` folder.
+- Move the unchanged original into that job's `floor-plans` folder under Chrissy's standing intake choice. Check for a name clash first; verify the file matches afterward and is no longer in its old place. Do not move unrelated files or take the only source away from another active job without her direction.
 - Never replace the source plan with the cleaned image.
 
 ## Step 2: Read before redrawing
@@ -61,6 +61,8 @@ Check these items with Chrissy:
 - Anything omitted because it could not be read.
 
 The draft is not an approved source until Chrissy confirms the layout and measurements.
+
+A request to save is not proof that the plan is correct. Record saving, layout approval and measurement review separately. If Chrissy saves a plan while saying it is wrong, retain the stated limitation; do not pass it to the next room image as an approved layout.
 
 ## Step 6: Save only after approval
 

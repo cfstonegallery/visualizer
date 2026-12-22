@@ -51,20 +51,19 @@ The Visualizer workspace contains shared instructions and separate client job fo
 - `visualizer-tools/material-scale-check.html` — simple browser tool that turns room and full-sheet measurements into exact sheet counts, a picture-scale preview, and words for the image maker.
 - `visualizer-tools/fresh-revision-builder.html` — simple browser tool that prepares a complete new image request from original and approved references while blocking rejected true-room visualizations.
 - `visualizer-tools/drawing-type-check.html` — simple browser tool that identifies whether a source is an overhead plan, wall view, wall-and-ceiling profile, or photograph and keeps each measurement in the correct role.
+- `visualizer-tools/finish-details-check.html` — separates original tile and cut size, checks physical band placement, and records surface-specific grout and unchanged room details.
+- `visualizer-tools/draft-chooser.html` — shows local numbered picture choices and prepares an exact-source choice or save note; it does not perform file operations.
 
 Keep these three special workspace files in uppercase exactly as shown.
 
 ### Client job folders
 
-- `Barsano` — new master-bath job with Marble Systems floor and wall references; the bathroom layout is still needed.
-- `Dobitsch` — active job with organized source images, swatches, visualizations, and handoffs.
-- `Esses` — client job folder that is currently empty.
-- `Misc` — separate folder for trial or miscellaneous work that may not become a regular client job.
+Client folder names and job indexes are kept in the private local workspace. Confirm the intended folder with Chrissy before starting a new job.
 
 ### Standard folders inside a client job
 
 - `floor-plans` — original room plans and layout drawings.
-- `measured-rooms` — room images with measurements or marked surfaces.
+- `measured-rooms` — room photographs, plus images with measurements or marked surfaces.
 - `swatches` — material and tile reference images.
 - `swatches/finalized-swatches` — retained finalized or extracted swatch copies grouped by material.
 - `visualizations` — Chrissy-approved room images worth saving.
@@ -72,7 +71,9 @@ Keep these three special workspace files in uppercase exactly as shown.
 
 ### File naming rule
 
-Use lowercase letters and hyphens. Do not use spaces or vague names such as `image1`, `final`, or `new`.
+For support files the agent creates, use lowercase letters and hyphens. Do not use vague names such as `image1`, `final`, or `new`.
+
+For a saved image generation, keep the filename Chrissy gives exactly as she typed it, including spaces and capital letters. Add an image extension if she leaves it out. Never change her image name to lowercase or hyphens.
 
 These are storage names only. When speaking with Chrissy or showing a file list in the future visualizer, use a friendly name with normal spaces and capitalization. Do not make Chrissy read a row of file-style names unless she needs the exact stored name. For example, show `2nd-fl-pwdr-rm.png` as **Second Floor Powder Room**, while keeping the stored filename unchanged.
 
@@ -85,7 +86,7 @@ Examples:
 - Floor plan: `master-bath-1st-floor-plan.png`
 - Measured room: `mudroom-2nd-floor-measured.png`
 - Swatch: `art-crafted-fern-3x12.jpeg`
-- Visualization: `powder-room-basement-iridian-white-8x8-manacor-4x4-v1.png`
+- Saved visualization: use the exact name Chrissy chooses.
 - Handoff: `handoff-master-bath-1st-floor.md`
 
 Use `v1`, `v2`, and later numbers only for saved versions that Chrissy chooses to keep. Do not call a file `final` unless Chrissy uses that word as the requested filename.
@@ -141,75 +142,22 @@ When Chrissy asks to turn an approved plan into a real-looking room, follow `ROO
 - A `-render` folder may be empty. An empty folder is not a swatch or product choice.
 - When Chrissy supplies an official product link, follow `PRODUCT_LINK_INTAKE_TEMPLATE.md`. Save the official image as a working swatch and keep its useful product details beside it.
 
-### Current Dobitsch job index
+### Confirmed workflow choices
 
-#### Floor plans
+- Move incoming originals into the selected job, rather than making duplicate source copies. Preserve them unchanged, check name clashes, verify the move and do not relocate unrelated files or files belonging to another active job without direction.
+- Create standard subfolders as needed. Room photographs belong in `measured-rooms`.
+- Reuse confirmed room answers. Workflow discovery must not block authorized visualization work when the important facts are known.
+- A folder switch sets the destination of new work; it does not authorize moving prior files.
+- Keep original tile size, finished cut size and mosaic sheet size separate. Check paired-piece product pictures before assigning dimensions.
+- Record band edges, row count, finish, edging and covered walls separately. Keep grout choices tied to their surfaces.
+- If an earlier picture cannot be identified, show unchanged numbered candidates and keep their exact source mapping. Do not generate another guess at the intended base.
+- Saving, layout acceptance and scale review are separate. A save request does not certify the measurements or approve a stated error. Preserve exact image names and verify the saved file matches the selected source.
+- Use Active, Waiting for your review, Complete and Archived. Complete means all requested images are approved. Archive only when Chrissy asks.
+- Handoffs contain approved details only. Keep failed-attempt history in private working records and the learning ledger.
 
-- `floor-plans/master-bath-1st-floor-plan.png` — first-floor master bathroom.
-- `floor-plans/mudroom-2nd-floor-plan.png` — second-floor mudroom.
-- `floor-plans/mudroom-architectural-floor-plan.png` — detailed mudroom plan with the long entry, right-side bench, far window, and side doors.
-- `floor-plans/powder-room-basement-plan.png` — basement powder room.
-- `floor-plans/2nd Fl Pwdr.png` — second-floor powder room, about 5 feet 6 inches wide by 5 feet 9 inches deep. Its existing source name predates the lowercase-and-hyphens rule and must not be renamed without Chrissy's approval.
-- `floor-plans/2nd Fl Main.png` — second-floor main bathroom with shower and seat, double vanity, and separate toilet area. Its existing source name predates the lowercase-and-hyphens rule and must not be renamed without Chrissy's approval.
+### Private job indexes
 
-#### Measured rooms
-
-- `measured-rooms/mudroom-2nd-floor-measured.png` — mudroom with red surface marks and corrected measurements.
-
-#### Main swatches
-
-- `swatches/art-crafted-fern-3x12.jpeg` — green handmade-look wall tile.
-- `swatches/iridian-white-8x8-scan.png` — Iridian White floor-tile scan.
-- `swatches/iridian-white-8x8-docx.jpeg` — Iridian White image extracted from a Word file.
-- `swatches/manacor-4x4.png` — Manacor square wall tile.
-- `swatches/manacor-beige-argile-4x4.jpeg` — official Glazzio Manacor Beige Argile 4 x 4 glossy wall-tile image.
-- `swatches/manacor-beige-argile-4x4-product-details.md` — official product facts, appearance notes, source links, and ordering caution.
-- `swatches/marmorea-bardiglio-12x12.jpeg` — medium-gray Marmorea Bardiglio 12 x 12 working swatch.
-- `swatches/marmorea-carrara-12x12.jpeg` — soft-white Marmorea Carrara 12 x 12 working swatch.
-- `swatches/marmorea-bardiglio-carrara-12x12-product-details.md` — shared collection facts, appearance notes, sources, and the current diagonal checkerboard use.
-- `swatches/pictura-luni-60x120.jpeg` — official Pictura Luni 24 x 47-inch swatch; pale warm white to light gray with soft cloudy plaster/concrete movement. The existing source-based filename predates the imperial-first rule.
-- `swatches/pictura-luni-product-details.md` — Naxos product details, listed sizes, surfaces, edge, thickness, mosaic, visual description, and source links.
-- `swatches/pastorelli-colorful-ocean-3x16.jpeg` — official Pastorelli Colorful Ocean Brick 3 x 16-inch maker image used as the main shower-wall reference.
-- `swatches/colorful-brick-ocean-3x16.jpeg` — small supporting room image from the retailer link Chrissy supplied.
-- `swatches/pastorelli-colorful-ocean-3x16-product-details.md` — Ocean Brick product facts, appearance notes, source links, and source differences.
-- `swatches/resplendent-12x24.jpeg` — pale Resplendent floor tile.
-- `swatches/wood-wall-16x48.jpeg` — warm wood-look shower-wall tile.
-- `swatches/resplendent-12x24-source-copy.jpeg` — retained duplicate source copy.
-- `swatches/wood-wall-16x48-source-copy.jpeg` — retained duplicate source copy.
-
-The matching files under `swatches/finalized-swatches` are retained organized copies. They are not different material choices.
-
-The retained copies are:
-
-- `swatches/finalized-swatches/art-crafted-fern-media/art-crafted-fern-3x12.jpeg`
-- `swatches/finalized-swatches/iridian-white-media/iridian-white-8x8.jpeg`
-- `swatches/finalized-swatches/resplendent-media/resplendent-12x24.jpeg`
-- `swatches/finalized-swatches/wood-wall-media/wood-wall-16x48.jpeg`
-
-The following retained-render folders currently contain no files and are not product choices:
-
-- `swatches/finalized-swatches/resplendent-render`
-- `swatches/finalized-swatches/wood-wall-render`
-
-#### Saved visualizations
-
-- `visualizations/1st-fl-master.png` — first-floor master bath with Resplendent floor and Wood Wall shower walls.
-- `visualizations/2nd-fl-main-bath.png` — toilet-free second-floor main bath with Luni Soft 12 x 24 on the main floor and Ocean Brick 3 x 16 on the shower walls.
-- `visualizations/2nd-fl-pwdr-rm.png` — second-floor powder room with Iridian White 8 x 8 floor tile, Beige Argile 4 x 4 wall tile, toilet left, and vanity right.
-- `visualizations/bsmt-pwdr-room.png` — basement powder room with green Art Crafted Fern vanity wall and toilet shown.
-- `visualizations/mudroom.png` — detailed mudroom with alternating Marmorea Bardiglio and Carrara 12 x 12 floor tile set diagonally.
-- `visualizations/mudroom-2nd-floor-v1.png` — plain mudroom base image.
-
-#### Handoffs
-
-- `handoff-project-overview.md` — full Dobitsch job history and working rules.
-- `handoff-main-bath-2nd-floor.md` — second-floor main-bath materials, layout, and toilet-free presentation choice.
-- `handoff-master-bath-1st-floor.md` — master-bath details.
-- `handoff-mudroom.md` — detailed mudroom plan, tile references, diagonal checkerboard, and saved-image details.
-- `handoff-powder-room-2nd-floor.md` — second-floor powder-room materials and corrected fixture positions.
-- `handoff-powder-room-basement-manacor.md` — Manacor powder-room details and tile-count history.
-
-Read `handoff-project-overview.md` before revising an existing Dobitsch image. Then read the room-specific handoff when one exists.
+Read the current job’s private approved handoff and source index before revising its images. Client-specific plans, material lists and saved-image indexes are omitted from this public copy.
 
 ### Current build state
 
@@ -217,18 +165,13 @@ The workspace currently contains organized plans, swatches, saved room images, h
 
 ## First assignment for the next agent
 
-The next agent's first job is to help Chrissy organize this Visualizer workspace and define the workflow that IT should build for her. Do not begin by generating another room image.
+Continue defining the remaining workflow alongside Chrissy's requested work. Read the confirmed choices in `VISUALIZER_WORKFLOW.md` first. Do not restart discovery or delay an authorized room image to ask questions already answered. The initial instruction to begin with an inventory does not override Chrissy's later request that workflow setup must not block visualizations.
 
-There are currently four client job folders:
-
-- `Barsano`
-- `Dobitsch`
-- `Esses`
-- `Misc`
+Find the available client folders in the private local workspace.
 
 The `output` directory is not a client job folder.
 
-Begin with a read-only inventory of the two job folders. Briefly explain what appears to be stored in each one, but do not move, rename, delete, or reorganize existing files until Chrissy has approved a proposed structure.
+When workspace organization is requested, begin with a read-only inventory of the relevant job folders. Do not reorganize existing files without authorization. Chrissy's standing choice to move new incoming originals into a confirmed job remains in effect.
 
 Lead Chrissy through workflow discovery with short, plain-language questions, preferably one decision at a time. Do not expect her to design a technical system or know IT terminology. Translate her real working habits into clear requirements for IT.
 
@@ -333,4 +276,4 @@ If Chrissy does not want a generation saved, do not copy it into the job folder.
 
 Address the user as Chrissy. Always use simple, everyday language. Do not use jargon. Keep questions short, explicit, and limited to one decision at a time so she can answer quickly.
 
-When Chrissy gives an agent a name, use that name until she changes it. The agent assigned to the Dobitsch job is named **Dobitsch**. Do not call that agent Beach.
+When Chrissy gives an agent a name, use that name until she changes it. Keep job-specific name assignments in the private local job record.

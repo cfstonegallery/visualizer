@@ -6,7 +6,7 @@ This file is a living guide. Each future Zoe cycle must read it and add or corre
 
 The pictures produced by the visualizer are design aids. Product instructions, the tile installer, and current trade standards control the real installation.
 
-Last updated: 2026-10-13
+Last updated: 2026-12-22
 
 ## Drawing and room-shape terms
 
@@ -130,6 +130,13 @@ Last updated: 2026-10-13
 | **Sheet-mounted mosaic** | Small pieces held together on a sheet for installation. The sheet joints should not show more than the joints within each sheet. |
 | **Multi-tile reference image** | One picture that shows several separate tiles together. Visible grout lines reveal the separate tiles. The whole picture must not be treated as one tile. |
 | **Grout joint** | The planned space between tiles that is filled with grout. |
+| **Parent tile / original uncut tile** | The full tile before a smaller piece is cut from it. A 12 × 12-inch parent tile can be the material reference for a finished 6 × 6-inch cut. The two sizes must stay separate. |
+| **Finished cut size** | The size of the piece that actually appears in the layout after cutting. Use cropped portions of the parent face rather than shrinking the whole face into each cut. |
+| **Paired display picture** | A product picture showing two pieces together, sometimes joined into a V. Check each piece separately; the combined outline is not one tile. |
+| **Band start** | The measured edge of a decorative strip. Say either floor to bottom of band or ceiling to top of band; these are different measurements. Count the rows and edging separately. |
+| **Jolly edging** | A slim finishing piece used at an edge or to mark a band. Match its product, color and finish, and state where it starts and stops. |
+| **Blending grout** | Grout close in color to the field tile so the joints look quiet. It changes the filled joints, not the tile's own color or veining. |
+| **Roof ridge** | The high line where two sloping roof faces meet. Keep a cupola's ridge position separate from its base size and height. |
 | **Joint width** | The measured width of the grout space. It changes the visible scale and the number of courses that fit. |
 
 ## Installation and quality terms that affect the picture

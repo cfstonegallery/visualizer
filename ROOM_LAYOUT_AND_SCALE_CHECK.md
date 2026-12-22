@@ -54,6 +54,8 @@ Also record what the doorway or camera lines up with. Do not rely only on words 
 
 Ask Chrissy to approve the four-wall map when the plan can be read more than one way.
 
+Record the entry door's hinge side, closed position and inward swing separately from the solid walls. Show a closet behind that door as concealed when the chosen camera hides it. Keep full-height walls, low walls and glass distinct. A drawn door leaf is not a built partition. Note which wall a shower fitting projects out of and which way it faces. Use a fixed corner, opening or center line for precise positions; saying only “move right” is not enough after a camera change.
+
 ## Part 3: Identify the exact product picture
 
 Before using a material picture, decide what the picture shows:
@@ -64,6 +66,8 @@ Before using a material picture, decide what the picture shows:
 - A room picture showing an installed repeat.
 
 Record the maker, collection, color, exact item number, individual piece size, full sheet size, and the complete repeat. Count visible grout lines when they help show how many pieces are in the picture.
+
+Also distinguish one individual piece from a paired display picture. Record a parent tile's original size separately from the finished cut. An overhead material-only diagram does not require invented walls, furniture or room heights.
 
 When a collection contains several products with similar names, do not choose from the color or shape name alone. Match the exact item number and flat product picture.
 
@@ -88,6 +92,12 @@ Write the expected counts into the image instructions. Examples:
 - A 48 x 36-inch shower using a wider-than-deep 11 x 12 1/2-inch sheet shows about 3.84 sheet widths across when the 12 1/2-inch side runs across the shower, and 3.27 sheet depths when the 11-inch side runs front to back. If the sheet shows about 12 pieces across and 12 rows deep, the second check is about 46 pieces across and 39 rows deep before edge cuts and camera perspective.
 
 ## Part 5: Review the result
+
+For wall bands, use `visualizer-tools/finish-details-check.html`. Record whether the stated distance ends at the band's bottom from the floor or its top from the ceiling. Record row count, each tile's height, finish, edging and covered walls separately. For example, nominal 4-inch courses on a 108-inch wall with a two-row band beginning 48 inches above floor give 12 rows below, an 8-inch band and 13 rows above before joints and edging. Two rows alone do not establish correct band position. Stop both band and edging at the shower boundary when that is the agreed surface limit, including in reflections.
+
+For grout, state which surface receives which color. A blending grout change alters the joints; it must not wash out the tile's own veins. Keep contrasting floor grout separate from wall grout.
+
+For angled or repeated designs, check overall surface proportions as well as tile proportions. A dimension label on a distorted picture does not make its drawing correct. A 24-inch square turned diagonally spans about 33.94 inches corner to corner; a straight 24-inch count cannot be used as its diagonal span.
 
 Check these separately:
 
